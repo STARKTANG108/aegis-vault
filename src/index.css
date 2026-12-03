@@ -1,0 +1,71 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    color-scheme: dark;
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+
+  body {
+    margin: 0;
+    background-color: #090b10;
+    color: #edf0f7;
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+    overflow: hidden;
+    user-select: none;
+  }
+
+  input,
+  textarea {
+    user-select: text;
+  }
+}
+
+/* Custom minimal dark scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(216, 180, 103, 0.22);
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(216, 180, 103, 0.42);
+}
+
+.vault-glass {
+  background: linear-gradient(180deg, rgba(20, 25, 38, 0.86) 0%, rgba(13, 17, 27, 0.94) 100%);
+  border: 1px solid rgba(216, 180, 103, 0.16);
+  box-shadow: 0 24px 64px rgba(0, 0, 0, 0.55), inset 0 1px 0 rgba(255, 245, 220, 0.05);
+}
+
+.gold-btn {
+  background: linear-gradient(135deg, #e7c578 0%, #c69a43 100%);
+  color: #0b0d12;
+  font-weight: 600;
+  box-shadow: 0 8px 24px rgba(216, 180, 103, 0.22);
+}
+
+.gold-btn:hover:not(:disabled) {
+  background: linear-gradient(135deg, #f1d38e 0%, #d4a84e 100%);
+}
+
+.gold-btn:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.mono-secret {
+  font-family: "SF Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  letter-spacing: 0.03em;
+}
